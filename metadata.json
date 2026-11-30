@@ -1,0 +1,6 @@
+{
+  "name": "MedGrid — Hospital Equipment Finder",
+  "description": "Real-time hospital equipment availability search, staff inventory management, and facility verification portal.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
